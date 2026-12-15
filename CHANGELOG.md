@@ -82,3 +82,12 @@ NPM security update ([CVE-2025-7783](https://github.com/advisories/GHSA-fjxv-7rq
 
 - Upgraded outdated NPM packages
 - NPM security updates
+
+## [2.1.5] - 2026-11-10
+
+- Upgraded outdated NPM packages
+- NPM security updates
+
+## [2.1.6] - 2026-12-15
+
+- NPM security, multiple CVEs ([brace-expansion](https://app.opencve.io/cve/?product=brace-expansion&vendor=juliangruber))
